@@ -1,5 +1,10 @@
 Parts links
 
+Raspberry Pi 4 Model B 2019 Quad Core 64 Bit WiFi Bluetooth
+[Amazon $119.94 -1G  $126.00 - 2G   $154.99 -4G](https://www.amazon.com/Raspberry-Model-2019-Quad-Bluetooth/dp/B07TC2BK1X?ref_=ast_sto_dp&th=1)
+
+Libre Computer Board AML-S905X-CC (Le Potato) 2GB 64-bit Mini Computer
+[Amazon](https://www.amazon.com/dp/B074P6BNGZ?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 
 GlobalSat ND-105C Micro USB GPS Receiver
 [Amazon $24.28](https://www.amazon.com/dp/B00N32HKIW?psc=1&ref=ppx_yo2ov_dt_b_product_details)
