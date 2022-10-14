@@ -1,4 +1,6 @@
 Parts links
+Raspberry Pi 4 Computer Model B 8GB Single Board Computer Suitable for Building Mini PC/Smart Robot/Game Console/Workstation/Media Center/Etc.
+[Amazon $186.50](https://www.amazon.com/dp/B0899VXM8F?psc=1&ref=ppx_yo2ov_dt_b_product_details)
 
 Raspberry Pi 4 Model B 2019 Quad Core 64 Bit WiFi Bluetooth
 [Amazon $119.94/1G  $126.00/2G   $154.99/4G](https://www.amazon.com/Raspberry-Model-2019-Quad-Bluetooth/dp/B07TC2BK1X?ref_=ast_sto_dp&th=1)
