@@ -13,3 +13,4 @@
 
 [JetRacer](https://github.com/NVIDIA-AI-IOT/jetracer)
 
+[Waveshare Jetracer Pro Modified by Triton AI](https://www.youtube.com/watch?v=bwDbZgUgWmc)
