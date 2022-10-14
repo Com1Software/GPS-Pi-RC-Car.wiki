@@ -3,3 +3,13 @@
 [Traxxas](https://traxxas.com/)
 
 [Redcat Racing](https://www.redcatracing.com/)
+
+
+[2018FallTeam7](https://guitar.ucsd.edu/maeece148/index.php/2018FallTeam7)
+
+
+[NVIDIA’s DIY Autonomous Car Race](https://developer.nvidia.com/embedded/diy-ai-race)
+
+
+[JetRacer](https://github.com/NVIDIA-AI-IOT/jetracer)
+
