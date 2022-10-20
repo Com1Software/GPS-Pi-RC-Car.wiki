@@ -16,3 +16,6 @@
 [Waveshare Jetracer Pro Modified by Triton AI](https://www.youtube.com/watch?v=bwDbZgUgWmc)
 
 [Autonomous driving RC Car OpenCV RaspberryPi4 Arduino Uno](https://www.youtube.com/watch?v=KArfNQOBRbo)
+
+
+[69 car projects](https://create.arduino.cc/projecthub/projects/tags/car?page=1)
