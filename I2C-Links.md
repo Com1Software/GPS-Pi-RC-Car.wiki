@@ -1,0 +1,1 @@
+Wikipedia [I2C](https://en.wikipedia.org/wiki/I%C2%B2C)
